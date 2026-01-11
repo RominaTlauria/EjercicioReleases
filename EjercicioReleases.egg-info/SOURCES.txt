@@ -1,0 +1,6 @@
+README.md
+setup.py
+EjercicioReleases.egg-info/PKG-INFO
+EjercicioReleases.egg-info/SOURCES.txt
+EjercicioReleases.egg-info/dependency_links.txt
+EjercicioReleases.egg-info/top_level.txt
